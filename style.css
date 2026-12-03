@@ -1,6 +1,26 @@
-h1 {
-  color: aqua;
+.title {
+  color: blue;
   background-color: yellow;
   font-size: 50px;
   font-weight: bold;
+  transition: all 0.5s ease-in-out;
+}
+
+.title::first-letter {
+  color: red;
+}
+
+a {
+  color: bisque;
+  text-decoration: underline azure;
+  font-weight: 600;
+}
+
+a:visited {
+  color: yellow;
+  text-decoration: dotted; /* H.I.M */
+}
+.title:hover {
+  text-align: center;
+  color: blueviolet;
 }

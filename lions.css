@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: lightgray;
+  color: black;
+  padding: 20px;
+}
+
+.header {
+  background-color: navy;
+  color: white;
+  padding: 20px;
+}
+
+.shit {
+  color: yellow;
+  font-weight: bold;
+}
+
+.fuck {
+  background-color: yellow;
+  color: black;
+  font-weight: bold;
+  padding: 5px;
+  display: inline-block;
+}
+
+.news {
+  background-color: white;
+  padding: 20px;
+}
+
+.news h2 {
+  color: navy;
+}
+
+.date {
+  color: gray;
+  font-size: 12px;
+}
+
+.pic {
+  width: 250px;
+  height: 180px;
+  object-fit: cover;
+}
